@@ -81,6 +81,7 @@ a {
 
 .site-links {
   display: flex;
+  flex-wrap: wrap;
   gap: clamp(22px, 3vw, 46px);
 }
 
@@ -106,7 +107,8 @@ a {
 }
 
 .site-links a:hover::after,
-.site-links a:focus-visible::after {
+.site-links a:focus-visible::after,
+.site-links a[aria-current="page"]::after {
   transform: scaleX(1);
   transform-origin: left;
 }
@@ -370,6 +372,9 @@ a {
 @media (max-width: 680px) {
   .site-header {
     min-height: 64px;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    padding: 18px 0;
   }
 
   .brand {
@@ -382,7 +387,7 @@ a {
   }
 
   .site-links a {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .home {
@@ -448,10 +453,4 @@ a {
     font-size: 34px;
   }
 
-}
-
-@media (max-width: 420px) {
-  .site-links a:last-child {
-    display: none;
-  }
 }

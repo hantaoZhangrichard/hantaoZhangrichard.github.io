@@ -1,0 +1,278 @@
+.gems-page .page-shell {
+  height: 100svh;
+  min-height: max(600px, 100svh);
+}
+
+.gems-page .skip-link {
+  z-index: 1100;
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.gems-main {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vh, 32px);
+  min-height: 0;
+  padding: clamp(24px, 4vh, 48px) 0;
+}
+
+.gems-main h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(52px, 6vw, 80px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.map-frame {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #dce5e9;
+}
+
+#places-map {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #dce5e9;
+  font-family: var(--sans);
+}
+
+.map-message {
+  position: absolute;
+  z-index: 1;
+  top: 16px;
+  right: 16px;
+  left: 56px;
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--paper);
+  color: var(--body-copy);
+  font-size: 14px;
+}
+
+.map-message[hidden] {
+  display: none;
+}
+
+.sample-label {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.place-pin {
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--pin-color, var(--accent));
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--pin-color, var(--accent));
+  box-shadow: 0 2px 8px #091a3355;
+}
+
+.place-pin svg {
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+
+.place-pin--restaurant { --pin-color: #ffbd99; }
+.place-pin--cafe { --pin-color: #f3da9a; }
+.place-pin--shop { --pin-color: #a8ceff; }
+.place-pin--jewellery { --pin-color: #d5baff; }
+.place-pin--sport { --pin-color: #acdbc9; }
+.place-pin--market { --pin-color: #9bdee5; }
+.place-pin--gallery { --pin-color: #f3b8cf; }
+
+.gem-filters {
+  width: min(280px, calc(100vw - 2 * var(--gutter) - 70px));
+  font: 14px / 1.4 var(--sans);
+  pointer-events: none;
+}
+
+.gem-filter-toggle,
+.gem-filter-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  background: var(--paper);
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+
+.gem-filter-toggle {
+  margin-left: auto;
+  color: var(--ink);
+  box-shadow: 0 2px 8px #091a3326;
+  pointer-events: auto;
+}
+
+.gem-filters svg {
+  flex: none;
+  width: 17px;
+  height: 17px;
+  color: var(--pin-color, var(--accent));
+}
+
+.gem-filter-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 6px;
+  border: 1px solid var(--line);
+  padding: 8px;
+  background: var(--paper);
+  box-shadow: 0 4px 16px #091a3340;
+  pointer-events: auto;
+}
+
+.gem-filter-options[hidden] {
+  display: none;
+}
+
+.gem-filter-button {
+  min-width: 0;
+  gap: 6px;
+  padding: 7px 8px;
+  text-align: left;
+}
+
+.gem-filter-button:hover,
+.gem-filter-toggle:hover {
+  background: #142b46;
+  color: var(--ink);
+}
+
+.gem-filter-button[aria-pressed="true"] {
+  border-color: var(--pin-color, var(--accent));
+  background: #18334f;
+  color: var(--ink);
+}
+
+.gem-filter-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.popup-category {
+  display: block;
+  color: var(--soft);
+  font-size: 14px;
+}
+
+.popup-links {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.gems-page .popup-links a {
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.gems-page .leaflet-tooltip {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+}
+
+.place-pin:hover,
+.place-pin:focus-visible {
+  background: #35506e;
+}
+
+.gems-page .leaflet-popup-content-wrapper,
+.gems-page .leaflet-popup-tip {
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.gems-page .leaflet-popup-content {
+  margin: 20px 24px 20px 20px;
+  font: 16px / 1.5 var(--sans);
+}
+
+.gems-page .leaflet-popup-close-button {
+  color: var(--muted);
+}
+
+.gems-page .leaflet-popup-close-button:hover {
+  color: var(--ink);
+}
+
+.place-popup .popup-title {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.place-popup .popup-location {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.place-popup .popup-note {
+  margin: 12px 0 0;
+  color: var(--body-copy);
+}
+
+.gems-page .leaflet-control-zoom a {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.gems-page .leaflet-control-zoom a:hover,
+.gems-page .leaflet-control-zoom a:focus-visible {
+  background: #35506e;
+}
+
+.gems-page .leaflet-control-attribution {
+  background: #f3f6fa;
+  color: #243c56;
+}
+
+.gems-page .leaflet-control-attribution a {
+  color: #174d83;
+}
+
+@media (max-width: 600px) {
+  .gem-filter-options {
+    gap: 4px;
+    margin-top: 32px;
+    padding: 6px;
+  }
+
+  .gem-filters {
+    width: min(280px, calc(100vw - 2 * var(--gutter) - 20px));
+  }
+
+  .gem-filter-button {
+    min-height: 36px;
+    padding-right: 6px;
+    padding-left: 6px;
+  }
+}

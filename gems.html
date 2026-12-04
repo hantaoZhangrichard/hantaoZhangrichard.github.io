@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Gems. Hantao Zhang’s personal map of food, coffee, shops, sport, and art in London." />
+    <meta name="theme-color" content="#091a33" />
+    <title>Gems · Hantao Zhang</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="styles.css?v=20261204-navigation" />
+    <link rel="stylesheet" href="places.css?v=20261204-navigation" />
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="places.js?v=20261204-filters"></script>
+  </head>
+  <body class="gems-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Hantao Zhang, home">
+          <span>Hantao Zhang</span>
+          <span lang="zh-Hans">张涵韬</span>
+        </a>
+        <nav class="site-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a class="gems-link" href="gems.html" aria-current="page">Gems</a>
+          <a href="mailto:hantao.zhang.26@ucl.ac.uk">Email</a>
+          <a
+            href="https://scholar.google.com/citations?user=8DGgE3gAAAAJ&amp;hl=en"
+            target="_blank"
+            rel="noreferrer"
+          >Google Scholar</a>
+        </nav>
+      </header>
+      <main class="gems-main" id="main">
+        <h1>Gems</h1>
+        <div class="map-frame">
+          <div id="places-map" role="region" aria-label="Interactive map of gems. Select a pin to read more."></div>
+          <p class="map-message" id="map-message" role="status" hidden></p>
+          <noscript><p class="map-message">Enable JavaScript to explore the map.</p></noscript>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

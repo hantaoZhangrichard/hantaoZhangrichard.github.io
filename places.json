@@ -1,0 +1,506 @@
+[
+  {
+    "id": "jwd-liverpool-street",
+    "name": "JWD Lamian Noodle Bar",
+    "location": "155 Bishopsgate, London EC2M 3TQ",
+    "category": "restaurant",
+    "coordinates": [
+      51.5182442,
+      -0.0802172
+    ],
+    "sources": [
+      "https://ratings.food.gov.uk/business/1721350"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/3636959727",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "in2sports",
+    "name": "In2Sports",
+    "location": "40 Harbord Square, Wood Wharf, London E14 9QH",
+    "category": "sport",
+    "coordinates": [
+      51.5027884,
+      -0.009726
+    ],
+    "website": "https://in2sports.org/contact-us",
+    "sources": [
+      "https://in2sports.org/contact-us"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/9264883624",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "hg-soho",
+    "name": "Hg Soho",
+    "location": "21 St Anne’s Court, Soho, London W1F 0BJ",
+    "category": "restaurant",
+    "coordinates": [
+      51.5145685,
+      -0.1337764
+    ],
+    "website": "https://www.hg.uk/restaurants/soho-en/",
+    "sources": [
+      "https://www.hg.uk/restaurants/soho-en/"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/way/275102859",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "eataly-london",
+    "name": "Eataly London",
+    "location": "135 Bishopsgate, London EC2M 3YD",
+    "category": "market",
+    "coordinates": [
+      51.5187415,
+      -0.0801147
+    ],
+    "website": "https://eataly.co.uk/",
+    "sources": [
+      "https://eataly.co.uk/",
+      "https://eataly.co.uk/news/whats-on-in-our-market/"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/8579754666",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "koya-ko-hackney",
+    "name": "Koya Ko Hackney",
+    "location": "10–12 Broadway Market Mews, London E8 4TS",
+    "category": "restaurant",
+    "coordinates": [
+      51.5365215,
+      -0.0622469
+    ],
+    "website": "https://www.koya.co.uk/restaurant/hackney",
+    "sources": [
+      "https://www.koya.co.uk/restaurant/hackney"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/1418305",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "score-leisure-centre",
+    "name": "SCORE Leisure Centre",
+    "location": "2 Coronation Square, Leyton, London E10 5UN",
+    "category": "sport",
+    "coordinates": [
+      51.558766,
+      -0.013123
+    ],
+    "website": "https://www.better.org.uk/leisure-centre/london/waltham-forest/score-leisure-centre",
+    "sources": [
+      "https://www.better.org.uk/leisure-centre/london/waltham-forest/score-leisure-centre"
+    ],
+    "coordinatesSource": "https://www.better.org.uk/leisure-centre/london/waltham-forest/score-leisure-centre",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "cocoro-marylebone",
+    "name": "COCORO Marylebone",
+    "location": "31 Marylebone Lane, London W1U 2NH",
+    "category": "restaurant",
+    "coordinates": [
+      51.516731,
+      -0.1507668
+    ],
+    "website": "https://www.cocororestaurant.co.uk/branch-details-2-1",
+    "sources": [
+      "https://www.cocororestaurant.co.uk/branch-details-2-1"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/411588",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "bobo-wild-east-village",
+    "name": "Bobo & Wild — East Village",
+    "location": "3 West Park Walk, East Village, London E20 1DH",
+    "category": "cafe",
+    "coordinates": [
+      51.5467673,
+      -0.0101616
+    ],
+    "website": "https://www.boboandwild.co.uk/stratford",
+    "sources": [
+      "https://www.boboandwild.co.uk/stratford"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/1770025",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "aime-leon-dore",
+    "name": "Aimé Leon Dore",
+    "location": "32 Broadwick Street, Soho, London W1F 8JB",
+    "category": "shop",
+    "coordinates": [
+      51.5136074,
+      -0.1361628
+    ],
+    "website": "https://www.aimeleondore.com/pages/store-london",
+    "sources": [
+      "https://www.aimeleondore.com/pages/store-london"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/5536994661",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "double-rl",
+    "name": "RRL — Newburgh Street",
+    "location": "6 Newburgh Street, Soho, London W1F 7RQ",
+    "category": "shop",
+    "coordinates": [
+      51.5135895,
+      -0.1386076
+    ],
+    "website": "https://www.thisissoho.co.uk/plan-your-visit/itineraries/avid-adventurer/avid-adventurer-48-hours/",
+    "sources": [
+      "https://www.thisissoho.co.uk/plan-your-visit/itineraries/avid-adventurer/avid-adventurer-48-hours/",
+      "https://www.theindustry.fashion/ralph-lauren-opens-double-rl-store-in-soho/"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/14178744673",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "the-great-frog-soho",
+    "name": "The Great Frog — Soho",
+    "location": "10 Ganton Street, Soho, London W1F 7QR",
+    "category": "jewellery",
+    "coordinates": [
+      51.513279,
+      -0.1385679
+    ],
+    "website": "https://thegreatfroglondon.com/pages/store-finder",
+    "sources": [
+      "https://thegreatfroglondon.com/pages/store-finder"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/way/272084521",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "ralph-lauren-new-bond-street",
+    "name": "Ralph Lauren — New Bond Street",
+    "location": "1 New Bond Street, London W1S 3RL",
+    "category": "shop",
+    "coordinates": [
+      51.5097499,
+      -0.1412403
+    ],
+    "website": "https://www.ralphlauren.eu/locations/GB/London/902",
+    "sources": [
+      "https://www.ralphlauren.eu/locations/GB/London/902"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/456277366",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "omotesando-koffee",
+    "name": "Omotesando Koffee",
+    "location": "8 Newman Street, Fitzrovia, London W1T 1PB",
+    "category": "cafe",
+    "coordinates": [
+      51.5165327,
+      -0.1348275
+    ],
+    "website": "https://rathbonesquare.com/retail/omotesando-koffee/",
+    "sources": [
+      "https://rathbonesquare.com/retail/omotesando-koffee/"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/1098658",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "lee-valley-tennis",
+    "name": "Lee Valley Hockey and Tennis Centre",
+    "location": "Eton Manor, Leadmill Lane, London E20 3AD",
+    "category": "sport",
+    "coordinates": [
+      51.5527000427,
+      -0.0179811995
+    ],
+    "website": "https://www.better.org.uk/leisure-centre/lee-valley/hockey-and-tennis-centre",
+    "sources": [
+      "https://www.better.org.uk/leisure-centre/lee-valley/hockey-and-tennis-centre"
+    ],
+    "coordinatesSource": "https://www.better.org.uk/leisure-centre/lee-valley/hockey-and-tennis-centre",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "yakiniku-like-westfield",
+    "name": "Yakiniku Like — Westfield Stratford City",
+    "location": "Unit SU1119, Westfield Stratford City, London E20 1EJ",
+    "category": "restaurant",
+    "coordinates": [
+      51.5431848,
+      -0.008484
+    ],
+    "website": "https://yakiniku-like.co.uk/stratford-city/",
+    "sources": [
+      "https://yakiniku-like.co.uk/stratford-city/",
+      "https://ratings.food.gov.uk/business/1896439"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/5828117950",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "the-eight-chinatown",
+    "name": "The Eight",
+    "location": "68–70 Shaftesbury Avenue, Chinatown, London W1D 6LZ",
+    "category": "restaurant",
+    "coordinates": [
+      51.5118299,
+      -0.1320282
+    ],
+    "website": "https://www.theeightrestaurant.co.uk/",
+    "sources": [
+      "https://www.theeightrestaurant.co.uk/"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/1578893",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "yiqi-lah-chinatown",
+    "name": "YiQi Lah!",
+    "location": "18 Newport Court, Chinatown, London WC2H 7JS",
+    "category": "restaurant",
+    "coordinates": [
+      51.51184,
+      -0.1287131
+    ],
+    "sources": [
+      "https://ratings.food.gov.uk/business/1436827/yiqi-lah-london"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/1436827",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "dozo-soho",
+    "name": "Dozo Soho",
+    "location": "32 Old Compton Street, Soho, London W1D 4TP",
+    "category": "restaurant",
+    "coordinates": [
+      51.5133879,
+      -0.1310421
+    ],
+    "website": "https://www.dozosushi.co.uk/locations/soho",
+    "sources": [
+      "https://www.dozosushi.co.uk/locations/soho"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/412524",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "bento-ya",
+    "name": "Bento-ya",
+    "location": "11 Warren Street, Fitzrovia, London W1T 5LG",
+    "category": "restaurant",
+    "coordinates": [
+      51.5241755,
+      -0.1387307
+    ],
+    "website": "https://www.bentoyalondon.co.uk/",
+    "sources": [
+      "https://www.bentoyalondon.co.uk/"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/939496",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "scrt-redchurch-street",
+    "name": "SCRT — Screen Test",
+    "location": "63 Redchurch Street, Shoreditch, London E2 7DJ",
+    "category": "shop",
+    "coordinates": [
+      51.5245649,
+      -0.0744307
+    ],
+    "website": "https://scrt.onl/pages/about",
+    "sources": [
+      "https://scrt.onl/pages/about"
+    ],
+    "coordinatesSource": "https://scrt.onl/pages/about",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "goodhood",
+    "name": "Goodhood",
+    "location": "15 Hanbury Street, London E1 6QR",
+    "category": "shop",
+    "coordinates": [
+      51.5203644,
+      -0.0735972
+    ],
+    "website": "https://goodhoodstore.com/pages/about-goodhood",
+    "sources": [
+      "https://goodhoodstore.com/pages/about-goodhood",
+      "https://goodhoodstore.com/en-us/pages/terms-conditions"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/12189961404",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "kimchee-kings-cross",
+    "name": "Kimchee — King’s Cross",
+    "location": "2 Pancras Square, London N1C 4AG",
+    "category": "restaurant",
+    "coordinates": [
+      51.5337025,
+      -0.1251837
+    ],
+    "website": "https://kimchee.uk.com/",
+    "sources": [
+      "https://kimchee.uk.com/",
+      "https://www.kingscross.co.uk/kimchee"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/4751839926",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "outsiders-kings-cross",
+    "name": "Outsiders Store — King’s Cross",
+    "location": "Units 70–73, Coal Drops Yard, London N1C 4DQ",
+    "category": "shop",
+    "coordinates": [
+      51.5363233,
+      -0.1267374
+    ],
+    "website": "https://www.outsidersstore.com/pages/stores",
+    "sources": [
+      "https://www.outsidersstore.com/pages/stores",
+      "https://www.kingscross.co.uk/outsiders-store"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/6082053669",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "signorelli-east-village",
+    "name": "Signorelli — East Village",
+    "location": "7 Victory Parade, East Village, London E20 1FS",
+    "category": "cafe",
+    "coordinates": [
+      51.5467556,
+      -0.0122633
+    ],
+    "website": "https://www.signorelli.co.uk/our-story.html",
+    "sources": [
+      "https://www.signorelli.co.uk/our-story.html"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/4408274888",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "mama-pho-south-kensington",
+    "name": "Café Mama Pho — South Kensington",
+    "location": "24 Bute Street, South Kensington, London SW7 3EX",
+    "category": "restaurant",
+    "coordinates": [
+      51.4937997,
+      -0.1763924
+    ],
+    "website": "https://www.mamapho.co.uk/locations/south-kensington/",
+    "sources": [
+      "https://www.mamapho.co.uk/locations/south-kensington/",
+      "https://ratings.food.gov.uk/business/1284744"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/1836362282",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "mountain-beak-street",
+    "name": "Mountain",
+    "location": "16–18 Beak Street, Soho, London W1F 9RD",
+    "category": "restaurant",
+    "coordinates": [
+      51.5119723,
+      -0.1382219
+    ],
+    "website": "https://mountainbeakstreet.com/",
+    "sources": [
+      "https://mountainbeakstreet.com/"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/way/217876210",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "progress-running-club",
+    "name": "Progress Running Club",
+    "location": "98 Commercial Street, Spitalfields, London E1 6LZ",
+    "category": "shop",
+    "coordinates": [
+      51.5198127,
+      -0.0742525
+    ],
+    "website": "https://progressrunningclub.com/pages/contact-us",
+    "sources": [
+      "https://progressrunningclub.com/pages/contact-us",
+      "https://www.trumanbrewery.com/web/shopping.pl"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/way/157322974",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "national-gallery",
+    "name": "The National Gallery",
+    "location": "Trafalgar Square, London WC2N 5DN",
+    "category": "gallery",
+    "coordinates": [
+      51.508929,
+      -0.128299
+    ],
+    "website": "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+    "sources": [
+      "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+      "https://www.nationalgallery.org.uk/about-us/contact-us"
+    ],
+    "coordinatesSource": "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "courtauld-gallery",
+    "name": "The Courtauld Gallery",
+    "location": "Somerset House, Strand, London WC2R 0RN",
+    "category": "gallery",
+    "coordinates": [
+      51.5116244,
+      -0.1177002
+    ],
+    "website": "https://courtauld.ac.uk/gallery/plan-your-visit/",
+    "sources": [
+      "https://courtauld.ac.uk/gallery/plan-your-visit/"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/2647639741",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "hoko-brick-lane",
+    "name": "HOKO Hong Kong Café",
+    "location": "224 Brick Lane, Shoreditch, London E1 6SA",
+    "category": "cafe",
+    "coordinates": [
+      51.5246724,
+      -0.0714997
+    ],
+    "website": "https://www.hokolondon.co/brick-lane-cafe",
+    "sources": [
+      "https://www.hokolondon.co/brick-lane-cafe",
+      "https://ratings.food.gov.uk/business/1221420"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/10138850146",
+    "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "bang-bang-vietnamese",
+    "name": "Bang Bang Vietnamese Canteen",
+    "location": "53 Warren Street, Fitzrovia, London W1T 5NL",
+    "category": "restaurant",
+    "coordinates": [
+      51.5241902,
+      -0.1401754
+    ],
+    "website": "https://bangbangvietnamese.com/vietnamese-restaurant-london/",
+    "sources": [
+      "https://bangbangvietnamese.com/vietnamese-restaurant-london/"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/way/426232576",
+    "verifiedOn": "2026-12-04"
+  }
+]
