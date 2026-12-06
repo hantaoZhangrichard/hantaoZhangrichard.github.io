@@ -518,5 +518,22 @@
     ],
     "coordinatesSource": "https://www.openstreetmap.org/node/12761894258",
     "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "darlish-ice-cream-spitalfields",
+    "name": "Darlish Ice Cream — Spitalfields",
+    "location": "4 Brushfield Street, Spitalfields, London E1 6AN",
+    "category": "cafe",
+    "coordinates": [
+      51.5188405,
+      -0.0789136
+    ],
+    "website": "https://darlish.com/parlour/spitalfields/",
+    "sources": [
+      "https://darlish.com/parlour/spitalfields/",
+      "https://ratings.food.gov.uk/business/1759560"
+    ],
+    "coordinatesSource": "https://ratings.food.gov.uk/business/1759560",
+    "verifiedOn": "2026-12-06"
   }
 ]
