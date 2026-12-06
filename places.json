@@ -502,5 +502,21 @@
     ],
     "coordinatesSource": "https://www.openstreetmap.org/way/426232576",
     "verifiedOn": "2026-12-04"
+  },
+  {
+    "id": "flying-horse-coffee-shoreditch",
+    "name": "Flying Horse Coffee — Shoreditch",
+    "location": "4B Holywell Lane, Shoreditch, London EC2A 3ET",
+    "category": "cafe",
+    "coordinates": [
+      51.5240006,
+      -0.0779029
+    ],
+    "website": "https://flyinghorsecoffee.com/pages/locations1",
+    "sources": [
+      "https://flyinghorsecoffee.com/pages/locations1"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/node/12761894258",
+    "verifiedOn": "2026-12-06"
   }
 ]
