@@ -535,5 +535,21 @@
     ],
     "coordinatesSource": "https://ratings.food.gov.uk/business/1759560",
     "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "labour-and-wait-shoreditch",
+    "name": "Labour and Wait — Shoreditch",
+    "location": "85 Redchurch Street, Shoreditch, London E2 7DJ",
+    "category": "shop",
+    "coordinates": [
+      51.52469,
+      -0.07332
+    ],
+    "website": "https://labourandwait.co.uk/pages/shoreditch",
+    "sources": [
+      "https://labourandwait.co.uk/pages/shoreditch"
+    ],
+    "coordinatesSource": "https://www.openstreetmap.org/way/373262259",
+    "verifiedOn": "2026-12-06"
   }
 ]
