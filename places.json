@@ -551,5 +551,23 @@
     ],
     "coordinatesSource": "https://www.openstreetmap.org/way/373262259",
     "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "sauna-and-plunge-shoreditch",
+    "name": "Sauna & Plunge — Shoreditch",
+    "location": "124 Tabernacle Street, Shoreditch, London EC2A 4SA",
+    "category": "sport",
+    "coordinates": [
+      51.5255528,
+      -0.0843008
+    ],
+    "website": "https://saunaandplunge.life/",
+    "note": "Finnish and infrared saunas and cold plunge pools near Old Street.",
+    "sources": [
+      "https://saunaandplunge.life/contact/",
+      "https://saunaandplunge.life/"
+    ],
+    "coordinatesSource": "https://www.google.com/maps/place/Sauna+%26+Plunge/data=!4m2!3m1!1s0x48761dd773ce799b:0xe81512693d405c2d",
+    "verifiedOn": "2026-12-13"
   }
 ]
